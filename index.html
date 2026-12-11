@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Grand Luxe Hotel - Experience luxury hospitality at its finest">
+    <title>Grand Luxe Hotel | Luxury Accommodation & Spa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container" role="navigation" aria-label="Main navigation">
+            <a href="#" class="logo" aria-label="Grand Luxe Hotel Home">
+                <span class="logo-icon" aria-hidden="true">⌂</span>
+                <span class="logo-text">Grand Luxe</span>
+            </a>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#rooms" class="nav-link">Rooms & Suites</a>
+                <a href="#dining" class="nav-link">Dining</a>
+                <a href="#spa" class="nav-link">Spa & Wellness</a>
+                <a href="#amenities" class="nav-link">Amenities</a>
+                <a href="#location" class="nav-link">Location</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="btn btn-ghost" id="bookingBtn">Book a Stay</button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+                    <span class="hamburger" aria-hidden="true"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-background">
+                <div class="hero-slides">
+                    <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1920&q=80')"></div>
+                    <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=1920&q=80')"></div>
+                    <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1590490360182-c33d57733427?w=1920&q=80')"></div>
+                </div>
+                <div class="hero-overlay"></div>
+            </div>
+
+            <div class="hero-content container">
+                <div class="hero-text" data-aos="fade-up">
+                    <span class="hero-badge">Est. 1924 • Century of Excellence</span>
+                    <h1 id="hero-title" class="hero-title">Where Timeless Elegance Meets Modern Luxury</h1>
+                    <p class="hero-description">Experience unparalleled hospitality in the heart of the city. Our historic landmark hotel offers 247 exquisitely appointed rooms, world-class dining, and an award-winning spa.</p>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary" id="checkAvailabilityBtn">Check Availability</button>
+                        <button class="btn btn-secondary" id="virtualTourBtn">Virtual Tour</button>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-count="247">0</span>
+                            <span class="stat-label">Luxury Rooms</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="3">0</span>
+                            <span class="stat-label">Michelin Stars</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="100">0</span>
+                            <span class="stat-label">Years of Service</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="98">0</span>
+                            <span class="stat-label">% Guest Satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Booking Widget -->
+                <div class="booking-widget" data-aos="fade-up" data-aos-delay="200">
+                    <div class="booking-header">
+                        <h3>Reserve Your Stay</h3>
+                        <span class="booking-badge">Best Rate Guarantee</span>
+                    </div>
+                    <form class="booking-form" id="bookingForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="checkin">Check-in</label>
+                                <input type="date" id="checkin" name="checkin" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="checkout">Check-out</label>
+                                <input type="date" id="checkout" name="checkout" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="guests">Guests</label>
+                                <select id="guests" name="guests">
+                                    <option value="1">1 Guest</option>
+                                    <option value="2" selected>2 Guests</option>
+                                    <option value="3">3 Guests</option>
+                                    <option value="4">4 Guests</option>
+                                    <option value="5">5+ Guests</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="rooms">Rooms</label>
+                                <select id="rooms" name="rooms">
+                                    <option value="1" selected>1 Room</option>
+                                    <option value="2">2 Rooms</option>
+                                    <option value="3">3 Rooms</option>
+                                    <option value="4">4+ Rooms</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Search Availability</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="hero-scroll" aria-hidden="true">
+                <span>Scroll to Explore</span>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 5v14M19 12l-7 7-7-7"/>
+                </svg>
+            </div>
+        </section>
+
+        <!-- Rooms & Suites -->
+        <section id="rooms" class="section rooms" aria-labelledby="rooms-title">
+            <div class="container">
+                <header class="section-header" data-aos="fade-up">
+                    <span class="section-tag">Accommodations</span>
+                    <h2 id="rooms-title" class="section-title">Rooms & Suites</h2>
+                    <p class="section-description">Each room tells a story of craftsmanship, blending historic architectural details with contemporary comfort</p>
+                </header>
+
+                <div class="room-categories" id="roomCategories">
+                    <!-- Populated by JavaScript -->
+                </div>
+
+                <div class="section-cta" data-aos="fade-up">
+                    <a href="#" class="btn btn-outline">View All Accommodations</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dining -->
+        <section id="dining" class="section dining" aria-labelledby="dining-title">
+            <div class="container">
+                <header class="section-header" data-aos="fade-up">
+                    <span class="section-tag">Culinary Excellence</span>
+                    <h2 id="dining-title" class="section-title">Exceptional Dining</h2>
+                    <p class="section-description">Three distinctive venues, one commitment to culinary artistry</p>
+                </header>
+
+                <div class="dining-venues" id="diningVenues">
+                    <!-- Populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Spa & Wellness -->
+        <section id="spa" class="section spa" aria-labelledby="spa-title">
+            <div class="spa-background" style="background-image: url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1920&q=80')"></div>
+            <div class="spa-overlay"></div>
+            <div class="container">
+                <div class="spa-content" data-aos="fade-right">
+                    <header class="section-header">
+                        <span class="section-tag">Wellness & Rejuvenation</span>
+                        <h2 id="spa-title" class="section-title">The Grand Spa</h2>
+                        <p class="section-description">A sanctuary of tranquility spanning 3,000 square feet, offering bespoke treatments inspired by global wellness traditions</p>
+                    </header>
+
+                    <div class="spa-features">
+                        <div class="spa-feature" data-aos="fade-up" data-aos-delay="100">
+                            <div class="feature-icon">🏊</div>
+                            <h3>Indoor Pool</h3>
+                            <p>25-meter heated pool with city views</p>
+                        </div>
+                        <div class="spa-feature" data-aos="fade-up" data-aos-delay="200">
+                            <div class="feature-icon">🧖</div>
+                            <h3>Thermal Suite</h3>
+                            <p>Sauna, steam room & experience showers</p>
+                        </div>
+                        <div class="spa-feature" data-aos="fade-up" data-aos-delay="300">
+                            <div class="feature-icon">💆</div>
+                            <h3>Signature Treatments</h3>
+                            <p>Customized therapies by expert therapists</p>
+                        </div>
+                        <div class="spa-feature" data-aos="fade-up" data-aos-delay="400">
+                            <div class="feature-icon">🧘</div>
+                            <h3>Fitness & Yoga</h3>
+                            <p>State-of-the-art studio with daily classes</p>
+                        </div>
+                    </div>
+
+                    <a href="#" class="btn btn-primary" data-aos="fade-up" data-aos-delay="500">Book a Treatment</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Amenities -->
+        <section id="amenities" class="section amenities" aria-labelledby="amenities-title">
+            <div class="container">
+                <header class="section-header" data-aos="fade-up">
+                    <span class="section-tag">Hotel Features</span>
+                    <h2 id="amenities-title" class="section-title">World-Class Amenities</h2>
+                    <p class="section-description">Thoughtfully curated services to make your stay effortless and memorable</p>
+                </header>
+
+                <div class="amenities-grid" id="amenitiesGrid">
+                    <!-- Populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Location -->
+        <section id="location" class="section location" aria-labelledby="location-title">
+            <div class="container">
+                <header class="section-header" data-aos="fade-up">
+                    <span class="section-tag">Prime Location</span>
+                    <h2 id="location-title" class="section-title">In the Heart of Everything</h2>
+                    <p class="section-description">Steps from cultural landmarks, luxury shopping, and vibrant dining districts</p>
+                </header>
+
+                <div class="location-content">
+                    <div class="location-map" data-aos="fade-right">
+                        <div class="map-placeholder" id="map">
+                            <div class="map-marker" style="top: 30%; left: 50%;" data-tooltip="Grand Luxe Hotel">
+                                <span class="marker-pulse"></span>
+                            </div>
+                            <div class="map-marker" style="top: 20%; left: 65%;" data-tooltip="Convention Center (0.2 mi)"></div>
+                            <div class="map-marker" style="top: 45%; left: 70%;" data-tooltip="Museum District (0.5 mi)"></div>
+                            <div class="map-marker" style="top: 60%; left: 40%;" data-tooltip="Shopping District (0.3 mi)"></div>
+                            <div class="map-marker" style="top: 75%; left: 55%;" data-tooltip="Fine Dining Row (0.1 mi)"></div>
+                            <div class="map-marker" style="top: 40%; left: 30%;" data-tooltip="Park & Gardens (0.4 mi)"></div>
+                        </div>
+                    </div>
+
+                    <div class="location-highlights" data-aos="fade-left">
+                        <div class="highlight-item">
+                            <div class="highlight-icon">🚶</div>
+                            <div>
+                                <h3>Walk Score: 98/100</h3>
+                                <p>Walker's Paradise - errands don't require a car</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">🚇</div>
+                            <div>
+                                <h3>Metro Access</h3>
+                                <p>2-minute walk to Central Station (Red & Blue lines)</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">✈️</div>
+                            <div>
+                                <h3>Airport Transfer</h3>
+                                <p>25 minutes to International Airport via express train</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">🎭</div>
+                            <div>
+                                <h3>Cultural Attractions</h3>
+                                <p>5 museums, 3 theaters, and historic sites within 1 mile</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="section testimonials" aria-labelledby="testimonials-title">
+            <div class="container">
+                <header class="section-header" data-aos="fade-up">
+                    <span class="section-tag">Guest Experiences</span>
+                    <h2 id="testimonials-title" class="section-title">What Our Guests Say</h2>
+                </header>
+
+                <div class="testimonials-slider" id="testimonialsSlider">
+                    <div class="testimonials-track">
+                        <!-- Populated by JavaScript -->
+                    </div>
+                    <button class="slider-btn prev" aria-label="Previous testimonial">‹</button>
+                    <button class="slider-btn next" aria-label="Next testimonial">›</button>
+                    <div class="slider-dots" id="sliderDots"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="section newsletter" aria-labelledby="newsletter-title">
+            <div class="container">
+                <div class="newsletter-content" data-aos="fade-up">
+                    <h2 id="newsletter-title">Stay Connected</h2>
+                    <p>Receive exclusive offers, event invitations, and the latest news from Grand Luxe Hotel</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                    <p class="newsletter-note">We respect your privacy. Unsubscribe at any time.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo" aria-label="Grand Luxe Hotel Home">
+                        <span class="logo-icon" aria-hidden="true">⌂</span>
+                        <span class="logo-text">Grand Luxe</span>
+                    </a>
+                    <p>A landmark of luxury hospitality since 1924, where every stay becomes a cherished memory.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+                        <a href="#" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+                        <a href="#" aria-label="Twitter"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+                        <a href="#" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#rooms">Rooms & Suites</a></li>
+                        <li><a href="#dining">Dining</a></li>
+                        <li><a href="#spa">Spa & Wellness</a></li>
+                        <li><a href="#amenities">Amenities</a></li>
+                        <li><a href="#location">Location</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Guest Services</h4>
+                    <ul>
+                        <li><a href="#">Concierge</a></li>
+                        <li><a href="#">Transportation</a></li>
+                        <li><a href="#">Accessibility</a></li>
+                        <li><a href="#">Pet Policy</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Policies</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Cancellation Policy</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Accessibility Statement</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <address>
+                        <p>125 Grand Avenue</p>
+                        <p>New York, NY 10001</p>
+                        <p><a href="tel:+12125550124">+1 (212) 555-0124</a></p>
+                        <p><a href="mailto:reservations@grandluxe.com">reservations@grandluxe.com</a></p>
+                    </address>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Grand Luxe Hotel. All rights reserved.</p>
+                <div class="footer-badges">
+                    <img src="https://via.placeholder.com/80x40/1a1a2e/ffd700?text=Forbes+5*" alt="Forbes 5-Star" width="80" height="40">
+                    <img src="https://via.placeholder.com/80x40/1a1a2e/ffd700?text=AAA+Diamond" alt="AAA Five Diamond" width="80" height="40">
+                    <img src="https://via.placeholder.com/80x40/1a1a2e/ffd700?text=LEED+Gold" alt="LEED Gold Certified" width="80" height="40">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Booking -->
+    <div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close booking modal">&times;</button>
+            <div class="modal-header">
+                <h3 id="modalTitle">Complete Your Reservation</h3>
+            </div>
+            <form class="modal-form" id="modalForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">First Name</label>
+                        <input type="text" id="firstName" name="firstName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name</label>
+                        <input type="text" id="lastName" name="lastName" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="emailModal">Email</label>
+                        <input type="email" id="emailModal" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="specialRequests">Special Requests</label>
+                    <textarea id="specialRequests" name="specialRequests" rows="3"></textarea>
+                </div>
+                <div class="modal-summary" id="modalSummary"></div>
+                <button type="submit" class="btn btn-primary btn-block">Confirm Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
